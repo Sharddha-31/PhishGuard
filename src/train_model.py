@@ -13,6 +13,8 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import RandomizedSearchCV
 from sklearn.metrics import make_scorer
+import joblib
+import os
 
 if __name__ == "__main__":
     df = pd.read_csv("Data/processed_dataset.csv")
@@ -194,3 +196,16 @@ if __name__ == "__main__":
 
     print("\n--- Feature Importance ---")
     print(feature_importance)
+
+    # Create models directory
+    os.makedirs("models", exist_ok=True)
+
+    # Save trained model
+    joblib.dump(best_model, "models/phishing_model.joblib")
+
+    print("Model successfully saved.")
+
+    loaded_model = joblib.load("models/phishing_model.joblib")
+
+    print(loaded_model.predict(X_test.iloc[:5]))
+    print(best_model.predict(X_test.iloc[:5]))
