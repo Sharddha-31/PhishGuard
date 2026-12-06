@@ -1,6 +1,6 @@
 # PhishGuard — Machine Learning URL Detector
 
-PhishGuard is a machine learning-powered web application designed to identify potentially phishing URLs by analyzing their structural and lexical characteristics. The application uses an optimized Random Forest classifier to generate real-time predictions through an interactive Streamlit dashboard.
+PhishGuard is a machine learning-powered web application designed to identify potential URLs that are phishing. The application uses an optimized Random Forest classifier to generate real-time predictions through an interactive Streamlit dashboard.
 
 ## Features
 
