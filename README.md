@@ -44,19 +44,6 @@ The optimized Random Forest was selected based on its F1-score and reduced numbe
 
 These results represent performance on the original dataset's test split and have not yet been independently validated.
 
-## Hyperparameter Optimization
-
-The optimized Random Forest configuration:
-
-| Parameter | Value |
-|---|---|
-| Number of estimators | 50 |
-| Maximum depth | 20 |
-| Minimum samples split | 10 |
-| Minimum samples leaf | 4 |
-| Class weight | None |
-| Cross-validation folds | 3 |
-
 ## Dataset
 
 The original dataset is the [PhiUSIIL Phishing URL Dataset](https://archive.ics.uci.edu/dataset/967/phiusil%2Bphishing%2Burl%2Bdataset), available through the UCI Machine Learning Repository.
