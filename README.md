@@ -99,6 +99,10 @@ streamlit run app.py
 
 Open `http://localhost:8501` in your browser.
 
+## Example
+<img width="1470" height="869" alt="Screenshot 2026-12-07 at 6 48 57 PM" src="https://github.com/user-attachments/assets/db9b689f-8953-4190-89ed-f55572f7c81e" />
+
+
 ## Known Limitations
 
 During real-world testing, a dataset bias was identified in which URLs without the `www` prefix were disproportionately classified as phishing.
